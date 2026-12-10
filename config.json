@@ -19,15 +19,15 @@
     ]
   },
   "adminBot": [
-    "100071880593545",
+    "100070417483483",
     ""
   ],
   "DEV": [
-    "100071880593545",
+    "100070417483483",
     ""
   ],
   "GOD": [
-    "100071880593545",
+    "100070417483483",
     ""
   ],
   "whiteListMode": {
@@ -35,11 +35,11 @@
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "Goat-Bot-V2",
-  "prefix": "/",
+  "nickNameBot": "TESTING REPO",
+  "prefix": ".",
   "autoSetNickname": true,
-  "authorFB": "https://www.facebook.com/profile.php?id=100071880593545",
-  "authorName": "AminulSardar",
+  "authorFB": "https://www.facebook.com/saju.prince.35380399",
+  "authorName": "🐱🐱",
   "authorEmail": "secret",
   "database": {
     "type": "sqlite",
@@ -111,8 +111,8 @@
     },
     "telegram": {
       "enable": true,
-      "botToken": "7198162216:AAEro4ec81f_bgOlmrjiUUIWVKY0TdRnH_g",
-      "chatId": "6036932600",
+      "botToken": ":AAEro4ec81f_bgOlmrjiUUIWVKY0TdRnH_g",
+      "chatId": "",
       "note": "Can send notifications to many chatId, separate by comma or space, example: \"123456789 987654321\" (without backslash)"
     },
     "discordHook": {
